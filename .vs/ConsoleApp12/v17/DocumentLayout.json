@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ivanz\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\UnitTestingExamples-main\\UnitTestingExamples-main\\UnitTestEx\\UnitTestEx\\UnitTestProject\\FileTest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3726245-0D52-4164-AE29-06980AA27AE6}|ConsoleApp12\\ConsoleApp12.csproj|C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\consoleapp12\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3726245-0D52-4164-AE29-06980AA27AE6}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3726245-0D52-4164-AE29-06980AA27AE6}|ConsoleApp12\\ConsoleApp12.csproj|c:\\users\\ivanz\\source\\repos\\consoleapp12\\consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B3726245-0D52-4164-AE29-06980AA27AE6}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B3726245-0D52-4164-AE29-06980AA27AE6}|ConsoleApp12\\ConsoleApp12.csproj|C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\consoleapp12\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B3726245-0D52-4164-AE29-06980AA27AE6}|ConsoleApp12\\ConsoleApp12.csproj|solutionrelative:consoleapp12\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{269a02dc-6af8-11d3-bdc4-00c04f688e50}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FileTest.cs",
+              "DocumentMoniker": "C:\\Users\\ivanz\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\UnitTestingExamples-main\\UnitTestingExamples-main\\UnitTestEx\\UnitTestEx\\UnitTestProject\\FileTest.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\UnitTestingExamples-main\\UnitTestingExamples-main\\UnitTestEx\\UnitTestEx\\UnitTestProject\\FileTest.cs",
+              "ToolTip": "C:\\Users\\ivanz\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\UnitTestingExamples-main\\UnitTestingExamples-main\\UnitTestEx\\UnitTestEx\\UnitTestProject\\FileTest.cs",
+              "RelativeToolTip": "..\\..\\..\\OneDrive\\\u0420\u0430\u0431\u043E\u0447\u0438\u0439 \u0441\u0442\u043E\u043B\\UnitTestingExamples-main\\UnitTestingExamples-main\\UnitTestEx\\UnitTestEx\\UnitTestProject\\FileTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T20:50:03.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Program.cs",
+              "ToolTip": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Program.cs",
+              "RelativeToolTip": "ConsoleApp12\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T18:36:37.219Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\ConsoleApp12\\App.config",
+              "RelativeDocumentMoniker": "ConsoleApp12\\App.config",
+              "ToolTip": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\ConsoleApp12\\App.config",
+              "RelativeToolTip": "ConsoleApp12\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-05T20:19:02.712Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Class1.cs",
+              "RelativeDocumentMoniker": "ConsoleApp12\\Class1.cs",
+              "ToolTip": "C:\\Users\\ivanz\\source\\repos\\ConsoleApp12\\ConsoleApp12\\Class1.cs*",
+              "RelativeToolTip": "ConsoleApp12\\Class1.cs*",
+              "ViewState": "AgIAABwAAAAAAAAAAAAswB4AAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T18:37:37.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e5c86464-96be-4d7c-9a8b-abcb3bbf5f92}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
